@@ -1,10 +1,11 @@
 # LLMA-projekt
 Spolecny projekt Krizkova, Wawrzyk, Tomanik 
 
-Slozky: 
-		- Skripty pro spusteni
-		- Vysledky skriptu
-		- Zdrojove soubory
+## Slozky
+
+- Skripty pro spusteni
+- Vysledky skriptu
+- Zdrojove soubory
 		
 Slozka Skripty pro spusteni obsahuje dva scripty, ktere jsem spustila v Colabu. Spusti se v poradi train_distilbert_uncased.ipynb, pote train_distilbert_multilingual.ipynb.
 
